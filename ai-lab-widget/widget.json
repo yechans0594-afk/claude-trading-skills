@@ -1,6 +1,8 @@
-{"harness": "2.0", "platform": "android", 
+{
+  "harness": "2.0",
+  "platform": "android",
   "name": "AI Lab House",
-  "prompt": "Can you show me the ai lab, id like to make a visualization i can have of it on a page on my phone. A home screen widget",
+  "prompt": "Can you show me the ai lab, id like to make a visualization i can have of it on a page on my phone. A home screen widget Change: Yes, add that and let me type an idea (I type an idea, and Claude writes a short plan for me to approve)",
   "look": {
     "level": 4,
     "manner": true,
@@ -13,5 +15,10 @@
   },
   "hosts": [],
   "connector": null,
-  "updates": []
+  "updates": [],
+  "input": {
+    "action": "idea",
+    "hint": "What should the app do?",
+    "sample": "Split a dinner bill from a receipt photo"
+  }
 }
