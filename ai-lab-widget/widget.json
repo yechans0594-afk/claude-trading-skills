@@ -1,0 +1,17 @@
+{"harness": "2.0", "platform": "android", 
+  "name": "AI Lab House",
+  "prompt": "Can you show me the ai lab, id like to make a visualization i can have of it on a page on my phone. A home screen widget",
+  "look": {
+    "level": 4,
+    "manner": true,
+    "style": "Cutaway pixel house",
+    "idea": "Which floor your idea is on now",
+    "hero": "the name of the room at work, over a pixel house with that floor lit",
+    "archetype": "picture",
+    "palette": "sky #7FD3F8 (dark #1B2450), rooms #F3D9CC (dark #3B427A), lit #FFE27A, key #B8325F, soil #5A3A30",
+    "type": "Monospace Black for the room, Condensed Bold 14 and 16 for labels"
+  },
+  "hosts": [],
+  "connector": null,
+  "updates": []
+}

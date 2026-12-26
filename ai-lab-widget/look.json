@@ -1,0 +1,16 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "The AI lab house at a glance: five floors and a roof, the helper in each room and its job, where the demo idea is now, and a button that sends it up",
+  "asked": "a visualization of the ai lab I can have on a page on my phone; a home screen widget",
+  "theme": null,
+  "manner": "pixel-art cutaway house, like the AI lab house page",
+  "play": "pixel",
+  "build": "pet",
+  "ideas": [
+    {"name": "Cutaway house", "body": "level, a pixel house with one room a floor", "move": "level", "holds": "lit floor shows where the idea is, the helper in it who works", "own": true, "ground": "#7FD3F8 sky, #FBF3EE plaster, #5B3D36 outline, #FFB3CC blossom, #B8325F accent, night #1B2450", "rows": "a room: helper left, floor name and job", "fit": 5, "calm": false},
+    {"name": "Helper portrait", "body": "next, one big pixel helper in its room", "move": "symbol", "holds": "the creature shows which stage works, words its job", "own": true, "ground": "#FFC2D6 pink, #FFFAF4 paper, #5B3D36 outline, #B8325F accent, night #4A2440", "rows": "next floors under it, name and job", "fit": 4, "calm": false},
+    {"name": "Zigzag stairs", "body": "count, a staircase of six landings", "move": "lane", "holds": "the parcel's landing shows the stage", "own": true, "ground": "#8FD0CF teal, #E6CDB9 stone, #5B3D36 outline, #B8325F accent, night #1F4548", "rows": "a landing: name, helper", "fit": 3, "calm": false},
+    {"name": "Floor list", "body": "list, type and one box", "move": "plate", "holds": "the box marks the floor at work", "own": true, "ground": "#FFFAF4 paper, #FFC2D6 pink, #47322D ink, #B8325F accent, night #2C2338", "rows": "floor name, job in soft ink", "fit": 3, "calm": true}
+  ]
+}
